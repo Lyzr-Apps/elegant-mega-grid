@@ -1,0 +1,43 @@
+{
+  "agent_name": "Routing Agent",
+  "agent_id": "695cf1326363be71980efbe3",
+  "agent_purpose": "determines team routing based on analysis results",
+  "description": "Determines optimal team routing based on compliance and KYC analysis results",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Routing Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "actual_test_response": {
+    "raw_text": "Based on the provided information:\n- Compliance Score: 85/100 (Low Risk)\n- KYC Status: Pass\n- Document Type: Individual Account Opening\n- No red flags detected\n- All required documentation present\n\nRouting Recommendation: Onboarding Team\n\nJustification:\nThe case meets all standard criteria for a low-risk, compliant application:\n- High compliance score (85/100) indicates low risk\n- KYC status has passed \n- Complete documentation\n- No suspicious activities or red flags detected\n\nThe Onboarding Team is the most appropriate team to process this application, as it represents a straightforward, low-risk individual account opening that can proceed through standard onboarding procedures."
+  },
+  "test_timestamp": "2026-01-06T11:26:16.579123",
+  "test_passed": false
+}

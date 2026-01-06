@@ -1,0 +1,43 @@
+{
+  "agent_name": "Compliance Check Agent",
+  "agent_id": "695cf131457887dd859fc60d",
+  "agent_purpose": "analyzes regulatory compliance and generates compliance score",
+  "description": "Analyzes document compliance against regulatory standards and generates compliance assessment",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Compliance Check Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "actual_test_response": {
+    "raw_text": "Compliance Analysis Report\n\nRegulatory Compliance Assessment:\n\n1. Know Your Customer (KYC) Compliance:\n- Customer Name: John Smith \u2713 \n- Date of Birth: 15/03/1985 \u2713\n- Address Location: United Kingdom \u2713\n- Beneficial Ownership: Disclosed \u2713\n\n2. Anti-Money Laundering (AML) Screening:\n- Source of Funds: Stated as business income\n- Recommendation: Verify business income documentation\n- Additional verification required to substantiate income source\n\n3. Risk Factors Identified:\n- Limited information provided\n- No specific business details disclosed\n- No supporting documentation referenced\n\n4. Compliance Scoring:\n- Preliminary Compliance Score: 75/100\n- Rationale: \n  * Basic customer identification completed\n  * Beneficial ownership disclosed\n  * Income source requires further verification\n\n5. Recommended Actions:\n- Request additional documentation\n- Conduct enhanced due diligence\n- Verify business income through:\n  * Business registration documents\n  * Financial statements\n  * Tax returns\n  * Bank statements\n\n6. Sanctions Screening:\n- Basic check recommended\n- Full name and DOB should be cross-referenced against:\n  * International sanctions lists\n  * Politically Exposed Persons (PEP) databases\n\nRisk Level: Moderate\nFurther investigation and documentation required to confirm full compliance."
+  },
+  "test_timestamp": "2026-01-06T11:26:05.857915",
+  "test_passed": false
+}

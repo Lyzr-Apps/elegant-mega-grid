@@ -1,0 +1,15 @@
+{
+  "agent_name": "Routing Agent",
+  "agent_id": "695cf1326363be71980efbe3",
+  "test_message": "Determine routing based on: Compliance Score 85/100 (Low Risk), KYC Status Pass, Document Type Individual Account Opening, No red flags detected, All required documentation present. What team should handle this?",
+  "expected_purpose": "determines team routing based on analysis results",
+  "timestamp": "2026-01-06T11:26:16.578465",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "raw_text": "Based on the provided information:\n- Compliance Score: 85/100 (Low Risk)\n- KYC Status: Pass\n- Document Type: Individual Account Opening\n- No red flags detected\n- All required documentation present\n\nRouting Recommendation: Onboarding Team\n\nJustification:\nThe case meets all standard criteria for a low-risk, compliant application:\n- High compliance score (85/100) indicates low risk\n- KYC status has passed \n- Complete documentation\n- No suspicious activities or red flags detected\n\nThe Onboarding Team is the most appropriate team to process this application, as it represents a straightforward, low-risk individual account opening that can proceed through standard onboarding procedures."
+  },
+  "raw_response": "Based on the provided information:\n- Compliance Score: 85/100 (Low Risk)\n- KYC Status: Pass\n- Document Type: Individual Account Opening\n- No red flags detected\n- All required documentation present\n\nRouting Recommendation: Onboarding Team\n\nJustification:\nThe case meets all standard criteria for a low-risk, compliant application:\n- High compliance score (85/100) indicates low risk\n- KYC status has passed \n- Complete documentation\n- No suspicious activities or red flags detected\n\nThe Onboarding Team is the most appropriate team to process this application, as it represents a straightforward, low-risk individual account opening that can proceed through standard onboarding procedures."
+}

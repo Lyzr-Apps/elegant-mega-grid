@@ -1,0 +1,15 @@
+{
+  "agent_name": "Document Processing Manager",
+  "agent_id": "695cf138c2dad05ba69aeaaf",
+  "test_message": "Process a PDF document containing customer identification information, proof of address, and business entity details. Extract content and coordinate compliance, KYC, and routing analysis.",
+  "expected_purpose": "orchestrates document analysis and produces comprehensive report",
+  "timestamp": "2026-01-06T11:25:58.412347",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "raw_text": "Please upload the PDF document containing the customer identification information, proof of address, and business entity details. Once the file is received, I will extract the content and orchestrate the compliance, KYC, and routing analysis as requested."
+  },
+  "raw_response": "Please upload the PDF document containing the customer identification information, proof of address, and business entity details. Once the file is received, I will extract the content and orchestrate the compliance, KYC, and routing analysis as requested."
+}

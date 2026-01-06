@@ -1,0 +1,15 @@
+{
+  "agent_name": "KYC Verification Agent",
+  "agent_id": "695cf131c2dad05ba69aeaae",
+  "test_message": "Perform KYC validation on: Name: John Smith, DOB: 15/03/1985, Address: 123 Main Street, London, UK, ID Type: Passport, ID Number: XX1234567, Beneficial Owner: Jane Smith, Ownership: 100%. Verify all identity elements and flag any inconsistencies.",
+  "expected_purpose": "performs KYC validation and identity verification",
+  "timestamp": "2026-01-06T11:26:12.604402",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "raw_text": "KYC Verification Report:\n\nIDENTITY VERIFICATION:\n\n1. Personal Details:\n- Name: John Smith \u2713 (Consistent format)\n- Date of Birth: 15/03/1985 \u2713 (Valid date format)\n- Address: 123 Main Street, London, UK \u2713 (Complete address)\n\n2. Identification Documents:\n- ID Type: Passport \u2713 (Acceptable primary identification)\n- ID Number: XX1234567 \u2713 (Appears to be in standard format)\n\n3. Beneficial Ownership:\n- Beneficial Owner: Jane Smith \u2713\n- Ownership Percentage: 100% \u2713 (Complete ownership declared)\n\nVERIFICATION STATUS: PASS\n\nKEY FINDINGS:\n- All primary KYC elements are present\n- Identity information appears consistent\n- Beneficial ownership is clearly defined\n- No immediate red flags detected\n\nRECOMMENDATIONS:\n- Proceed with standard onboarding process\n- Recommend document verification against original documents\n- Conduct standard background checks\n\nADDITIONAL NOTES:\n- All provided information matches expected KYC validation criteria\n- No inconsistencies or suspicious elements identified\n\nFinal Status: APPROVED FOR FURTHER PROCESSING"
+  },
+  "raw_response": "KYC Verification Report:\n\nIDENTITY VERIFICATION:\n\n1. Personal Details:\n- Name: John Smith \u2713 (Consistent format)\n- Date of Birth: 15/03/1985 \u2713 (Valid date format)\n- Address: 123 Main Street, London, UK \u2713 (Complete address)\n\n2. Identification Documents:\n- ID Type: Passport \u2713 (Acceptable primary identification)\n- ID Number: XX1234567 \u2713 (Appears to be in standard format)\n\n3. Beneficial Ownership:\n- Beneficial Owner: Jane Smith \u2713\n- Ownership Percentage: 100% \u2713 (Complete ownership declared)\n\nVERIFICATION STATUS: PASS\n\nKEY FINDINGS:\n- All primary KYC elements are present\n- Identity information appears consistent\n- Beneficial ownership is clearly defined\n- No immediate red flags detected\n\nRECOMMENDATIONS:\n- Proceed with standard onboarding process\n- Recommend document verification against original documents\n- Conduct standard background checks\n\nADDITIONAL NOTES:\n- All provided information matches expected KYC validation criteria\n- No inconsistencies or suspicious elements identified\n\nFinal Status: APPROVED FOR FURTHER PROCESSING"
+}

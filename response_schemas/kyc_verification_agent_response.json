@@ -1,0 +1,43 @@
+{
+  "agent_name": "KYC Verification Agent",
+  "agent_id": "695cf131c2dad05ba69aeaae",
+  "agent_purpose": "performs KYC validation and identity verification",
+  "description": "Performs comprehensive KYC validation and identity verification checks on document content",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "KYC Verification Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "actual_test_response": {
+    "raw_text": "KYC Verification Report:\n\nIDENTITY VERIFICATION:\n\n1. Personal Details:\n- Name: John Smith \u2713 (Consistent format)\n- Date of Birth: 15/03/1985 \u2713 (Valid date format)\n- Address: 123 Main Street, London, UK \u2713 (Complete address)\n\n2. Identification Documents:\n- ID Type: Passport \u2713 (Acceptable primary identification)\n- ID Number: XX1234567 \u2713 (Appears to be in standard format)\n\n3. Beneficial Ownership:\n- Beneficial Owner: Jane Smith \u2713\n- Ownership Percentage: 100% \u2713 (Complete ownership declared)\n\nVERIFICATION STATUS: PASS\n\nKEY FINDINGS:\n- All primary KYC elements are present\n- Identity information appears consistent\n- Beneficial ownership is clearly defined\n- No immediate red flags detected\n\nRECOMMENDATIONS:\n- Proceed with standard onboarding process\n- Recommend document verification against original documents\n- Conduct standard background checks\n\nADDITIONAL NOTES:\n- All provided information matches expected KYC validation criteria\n- No inconsistencies or suspicious elements identified\n\nFinal Status: APPROVED FOR FURTHER PROCESSING"
+  },
+  "test_timestamp": "2026-01-06T11:26:12.605050",
+  "test_passed": false
+}

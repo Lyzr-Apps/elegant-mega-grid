@@ -1,0 +1,43 @@
+{
+  "agent_name": "Document Processing Manager",
+  "agent_id": "695cf138c2dad05ba69aeaaf",
+  "agent_purpose": "orchestrates document analysis and produces comprehensive report",
+  "description": "Orchestrates the document processing workflow and aggregates results from all sub-agents into a comprehensive report",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Document Processing Manager",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "actual_test_response": {
+    "raw_text": "Please upload the PDF document containing the customer identification information, proof of address, and business entity details. Once the file is received, I will extract the content and orchestrate the compliance, KYC, and routing analysis as requested."
+  },
+  "test_timestamp": "2026-01-06T11:25:58.413254",
+  "test_passed": false
+}

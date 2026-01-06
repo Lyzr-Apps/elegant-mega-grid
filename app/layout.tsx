@@ -19,8 +19,8 @@ import './globals.css'
 import { AgentInterceptorProvider } from '@/components/AgentInterceptorProvider'
 
 export const metadata: Metadata = {
-  title: 'Lyra App',
-  description: 'Built with Next.js, TypeScript, Tailwind CSS, and shadcn/ui',
+  title: 'Compliance & KYC Document Router',
+  description: 'Automated compliance and KYC verification for document processing',
 }
 
 export const viewport: Viewport = {
